@@ -9,6 +9,7 @@ Pick the JAR that matches your Minecraft version:
 | Minecraft | Download | Fabric Loader | Fabric API | Java |
 |---|---|---|---|---|
 | 26.4.1 | [ratswizz-keys-26.4.1.jar](https://github.com/zachmcune/ratswizz-keys/releases/latest/download/ratswizz-keys-26.4.1.jar) | 0.20.1+ | 0.170.0+26.4.1 | 25+ |
+| 26.4 | [ratswizz-keys-26.4.jar](https://github.com/zachmcune/ratswizz-keys/releases/latest/download/ratswizz-keys-26.4.jar) | 0.20.1+ | 0.170.0+26.4.1 | 25+ |
 | 26.3 | [ratswizz-keys-26.3.jar](https://github.com/zachmcune/ratswizz-keys/releases/latest/download/ratswizz-keys-26.3.jar) | 0.20.1+ | 0.170.0+26.3 | 25+ |
 | 26.2 | [ratswizz-keys-26.2.jar](https://github.com/zachmcune/ratswizz-keys/releases/latest/download/ratswizz-keys-26.2.jar) | 0.20.1+ | 0.161.2+26.2 | 25+ |
 | 26.1.2 | [ratswizz-keys-26.1.2.jar](https://github.com/zachmcune/ratswizz-keys/releases/latest/download/ratswizz-keys-26.1.2.jar) | 0.20.1+ | 0.155.5+26.1.2 | 25+ |
